@@ -2,6 +2,7 @@
 
 Java lab programs from my sixth semester, covering object-oriented design, custom exceptions, file handling and Swing desktop GUIs.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](LICENSE)
 ![Java](https://img.shields.io/badge/Java-8%2B-ED8B00?logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/GUI-Swing-5382A1)
 
@@ -20,14 +21,14 @@ Java lab programs from my sixth semester, covering object-oriented design, custo
 
 ## Run a program
 
-Needs JDK 8 or newer. Each file is self-contained:
+Needs JDK 8 or newer. Each file compiles on its own, except `ATMUI`:
 
 ```bash
 javac ATMSystem.java
 java ATMSystem
 ```
 
-Swap in any file name from the table. GUI programs open a window; console programs read from the terminal.
+Swap in any file name from the table. `ATMUI` uses the classes in `ATMSystem.java`, so compile both: `javac ATMSystem.java ATMUI.java`. GUI programs open a window; console programs read from the terminal.
 
 `accounts.dat` and `student.txt` are sample data files created by `ATMSystem` and `StudentFileHandler`.
 
@@ -38,3 +39,7 @@ Classes and inheritance · method overriding · custom checked exceptions · `tr
 ## Author
 
 [Abhyudaya Aware](https://github.com/dragyo7) · Computer Engineering, SVPCET Nagpur
+
+## License
+
+[MIT](LICENSE)
